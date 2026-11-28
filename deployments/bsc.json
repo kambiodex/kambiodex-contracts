@@ -1,0 +1,67 @@
+{
+  "network": "bsc",
+  "chainId": 56,
+  "deployedAt": "2026-11-22T04:26:33.673Z",
+  "deployer": "0xbc06E8a2810CBfBF3284F3111a45c484aDD3C33c",
+  "contracts": {
+    "factory": "0xADc7c6b43B830a368c187D4158a62bb4ca04DC36",
+    "nftDescriptorLibrary": "0xD5964185BB91D86C1f541b88F0Fc4592D568347e",
+    "positionDescriptor": "0x9daAD790B45C21eCDB3532415483E5B41A0b91bc",
+    "positionManager": "0x23f0c65C040590383cDBf70bc289343A40387704",
+    "swapRouter": "0x2A40F38d2b88E42448e4CF5f545ae6c99267Cc3e",
+    "quoterV2": "0xb63154b3BD91aCa4FeC167D8e35eeACB2ffC2d40",
+    "tickLens": "0x7Cd20C27a71413bE2Fff6FbAcB1C3D08bD6892d6",
+    "multicall": "0x3A543f9FcB3949e2c7F9964F97B36c937bd1D0e0",
+    "kbd": "0x554994613d2C311F178Cf864F8121c7B61994853",
+    "vault": "0xFa149bfDdb1657521e72Ba67231DEC3A303A928a",
+    "collector": "0xE2994dDAd61A7411De5268E883E999A84cFB8835"
+  },
+  "collectorTokens": [
+    "USDT",
+    "USDC",
+    "WBNB",
+    "ETH",
+    "BTCB",
+    "AAVE"
+  ],
+  "tokens": {
+    "USDT": "0x55d398326f99059fF775485246999027B3197955",
+    "USDC": "0x8AC76a51cc950d9822D68b83fE1Ad97B32Cd580d",
+    "ETH": "0x2170Ed0880ac9A755fd29B2688956BD959F933F8",
+    "BTCB": "0x7130d2A12B9BCbFAe4f2634d864A1Ee1Ce3Ead9c",
+    "AAVE": "0xfb6115445Bff7b52FeB98650C87f44907E58f802",
+    "WBNB": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c"
+  },
+  "pools": {
+    "KBD/USDT": {
+      "pool": "0x4597BAb21951c71346355dd52F47AD0E1bEaBdFe",
+      "kbdIsToken0": true,
+      "priceUsdAtCreation": 1
+    },
+    "KBD/USDC": {
+      "pool": "0xb1d201663bfabce8D9081Dc77d00368dAD8Fedf9",
+      "kbdIsToken0": true,
+      "priceUsdAtCreation": 1
+    },
+    "KBD/WBNB": {
+      "pool": "0x68FE309280F2E23cf4Cd53D3E22cB5049b265FC1",
+      "kbdIsToken0": true,
+      "priceUsdAtCreation": 540.96
+    },
+    "KBD/ETH": {
+      "pool": "0xD1940483dc8b67e56dAB3C9489B25C50dAc1D7a9",
+      "kbdIsToken0": false,
+      "priceUsdAtCreation": 1683.45
+    },
+    "KBD/BTCB": {
+      "pool": "0x806eCC168FDde86AC78dA0e86fB47b70869FE6Fb",
+      "kbdIsToken0": true,
+      "priceUsdAtCreation": 60082.61
+    },
+    "KBD/AAVE": {
+      "pool": "0xDC67ededb52783f776561E5521F539Cb562856e9",
+      "kbdIsToken0": true,
+      "priceUsdAtCreation": 97.24
+    }
+  }
+}

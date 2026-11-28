@@ -1,0 +1,97 @@
+{
+  "network": "bscTestnet",
+  "chainId": 97,
+  "deployedAt": "2026-11-19T21:12:58.490Z",
+  "deployer": "0xB090F0cC1BD7ECCe0D5DA02C0c8566bA551Ede8f",
+  "launchWallet": "0xB090F0cC1BD7ECCe0D5DA02C0c8566bA551Ede8f",
+  "contracts": {
+    "factory": "0x9769d54E8ad57B2968022ABC05EcC042de74eb5F",
+    "nftDescriptorLibrary": "0x749Be44D7DE3FA09BE4a6c575A49cB564D36D948",
+    "positionDescriptor": "0xE305A5C0D475890FD835a74a79dA52a860c840bc",
+    "positionManager": "0x1E83aD2665FfEb674CE1B0Db1A44d1d78c59Dfad",
+    "swapRouter": "0x839003f02B465c7A8f17a60313Fd2C0631C4bf0b",
+    "quoterV2": "0x55054F9Ac6D271F38142D2DA1E140d3D7fB2789E",
+    "tickLens": "0xB4fF6f9dAb40C40D84ea1cF2c2671e53bc5493fC",
+    "multicall": "0x7D094F88c0FB33B4596627A66147ea6c284aF29D",
+    "kbd": "0x2FfF9cd83F0Ff77DD923EFaD482bA16bDF1b2a2c",
+    "vault": "0xCafE5FA712ef33f98E8e263ac66e000865004808",
+    "collector": "0x7Af7Ef735484fE81aDbBBfF2F35C7A7a54647587"
+  },
+  "tokens": {
+    "USDT": "0xd8B1cfdE716ce63A05D929907747be279dD8a817",
+    "USDC": "0x0983efE8E56de4d0f38768e14Ae5b5e20D640ca8",
+    "ETH": "0xE0dDc7F25e595bDB21C8B7033f6f983132105b7F",
+    "BTCB": "0xdc0c1f1F5a9a651851698aF5A1D7B0769a6D0d1c",
+    "AAVE": "0x80f02d842A2331c78a034e80C47BF3a6fcF2d8f8",
+    "WBNB": "0xae13d989daC2f0dEbFf460aC112a837C89BAa7cd"
+  },
+  "pools": {
+    "KBD/USDT": {
+      "pool": "0xcC62222A6b0f0faA6106241Fa9285D5d2Ae9A38b",
+      "kbdIsToken0": true,
+      "anchorId": 1,
+      "wallId": 2,
+      "wallTicks": [
+        -22920,
+        115130
+      ]
+    },
+    "KBD/USDC": {
+      "pool": "0x8dcfB75f67238a40669d296337b26c0eAEE4479B",
+      "kbdIsToken0": false,
+      "anchorId": 3,
+      "wallId": 4,
+      "wallTicks": [
+        -115130,
+        22920
+      ]
+    },
+    "KBD/WBNB": {
+      "pool": "0x29DA463A0EEce29Af4d4aB3284dfb5be3f04583B",
+      "kbdIsToken0": true,
+      "anchorId": 5,
+      "wallId": 6,
+      "wallTicks": [
+        -86720,
+        51340
+      ]
+    },
+    "KBD/ETH": {
+      "pool": "0x1d54c0f20C30f8C6366b57D39cae242a91Bea4C0",
+      "kbdIsToken0": true,
+      "anchorId": 7,
+      "wallId": 8,
+      "wallTicks": [
+        -97940,
+        40110
+      ]
+    },
+    "KBD/BTCB": {
+      "pool": "0xB6894A51516265f0CE43c4C5c6B9A82ab6d24611",
+      "kbdIsToken0": true,
+      "anchorId": 9,
+      "wallId": 10,
+      "wallTicks": [
+        -133670,
+        4380
+      ]
+    },
+    "KBD/AAVE": {
+      "pool": "0xD4D6FE49E8C90ece8FF5299b9b72A5D6F6BaED1d",
+      "kbdIsToken0": true,
+      "anchorId": 11,
+      "wallId": 12,
+      "wallTicks": [
+        -69760,
+        68300
+      ]
+    }
+  },
+  "layer3": {
+    "scale": 0.03,
+    "kbdBought": "2966.955429995973316348",
+    "stakeIds": [
+      1
+    ]
+  }
+}

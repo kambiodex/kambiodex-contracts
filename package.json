@@ -1,0 +1,42 @@
+{
+  "name": "kambiodex-contracts",
+  "version": "1.0.0",
+  "description": "KAMBIODEX smart contracts on BNB Chain: Uniswap V3 fork, KBD token, Vault (staking) and Collector",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test"
+  },
+  "keywords": [
+    "dex",
+    "defi",
+    "bnb-chain",
+    "bsc",
+    "uniswap-v3",
+    "amm",
+    "staking"
+  ],
+  "author": "KAMBIODEX",
+  "license": "GPL-2.0-or-later",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-chai-matchers": "^2.1.2",
+    "@nomicfoundation/hardhat-ethers": "^3.1.3",
+    "@nomicfoundation/hardhat-network-helpers": "^1.1.2",
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@nomicfoundation/hardhat-verify": "^2.1.4",
+    "@openzeppelin/contracts": "^5.0.2",
+    "@uniswap/v3-core": "^1.0.1",
+    "@uniswap/v3-periphery": "^1.4.4",
+    "chai": "^4.5.0",
+    "dotenv": "^16.6.1",
+    "ethers": "^6.17.0",
+    "hardhat": "^2.22.17",
+    "oz3": "npm:@openzeppelin/contracts@^3.4.2-solc-0.7",
+    "solc": "^0.8.24",
+    "solc-076": "npm:solc@^0.7.6"
+  },
+  "homepage": "https://www.kambiodex.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kambiodex/kambiodex-contracts.git"
+  }
+}
