@@ -1,0 +1,10 @@
+node_modules
+artifacts
+cache
+coverage
+typechain-types
+# secrets: private keys and API keys never go to GitHub
+.env
+.env.*
+!.env.example
+*.key
